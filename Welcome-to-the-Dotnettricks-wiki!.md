@@ -1,6 +1,4 @@
-Welcome to the dotnettricks wiki!
 
-Dot Net Tricks is internationally recognized for providing hands-on real-time project development training. We are a rapidly evolving organization and a major player in E-learning that provides corporate training, consultancy, expert-led online/classroom training through Learning Management System (LMS) on real time project development for beginners/working professionals, enabling them to accomplish the latest industry requirements.
 
 **## Dotnettricks Training Courses:**
 1. [Azure Training](https://www.dotnettricks.com/training/masters-program/microsoft-azure		)
